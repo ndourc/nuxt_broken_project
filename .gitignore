@@ -1,16 +1,9 @@
-# Nuxt 3 .gitignore
-
-# Nuxt dev/build outputs
 .output
 .nuxt
 .nitro
 .cache
 dist
-
-# Node dependencies
 node_modules
-
-# Logs
 logs
 *.log
 npm-debug.log*
@@ -18,18 +11,12 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 .pnpm-debug.log*
-
-# OS
 .DS_Store
 .fleet
 .idea
-
-# Local env files
 .env
 .env.*
 !.env.example
-
-# Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 *.suo
@@ -38,8 +25,6 @@ lerna-debug.log*
 *.sln
 *.sw?
 *.code-workspace
-
-# Yarn
 .yarn-integrity
 .yarn/cache
 .yarn/unplugged
